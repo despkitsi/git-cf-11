@@ -1,0 +1,22 @@
+package gr.aueb.cf.ch1;
+
+public class Main2 {
+    public static void main(String[] args) {
+        System.out.println("Hello World!");
+    }
+
+    public static class Main {
+        public static void main(String[] args) {
+            int a = 5;
+            int b = 10;
+            int sum = 0;
+
+            public static int sum(int a, int b){
+                return a + b;
+            }
+            public static int sub(int a, int b) {
+                return a -b;
+            }
+        }
+    }
+}
